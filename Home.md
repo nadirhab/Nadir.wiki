@@ -1,0 +1,1 @@
+'Nadir' and 'sumbul'
